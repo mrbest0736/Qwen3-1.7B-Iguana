@@ -1,0 +1,8 @@
+fastapi
+huggingface_hub
+playwright
+pydantic
+requests
+torch
+transformers>=4.51.0
+uvicorn
